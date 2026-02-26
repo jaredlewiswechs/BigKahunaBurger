@@ -1,0 +1,444 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4B0000000000000000000001 /* NewtonApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000001 /* NewtonApp.swift */; };
+		4B0000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000002 /* ContentView.swift */; };
+		4B0000000000000000000003 /* PARCRIEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000003 /* PARCRIEngine.swift */; };
+		4B0000000000000000000004 /* StateDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000004 /* StateDiff.swift */; };
+		4B0000000000000000000005 /* CognitiveLoop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000005 /* CognitiveLoop.swift */; };
+		4B0000000000000000000006 /* NewtonTutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000006 /* NewtonTutor.swift */; };
+		4B0000000000000000000007 /* GenerableTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000007 /* GenerableTypes.swift */; };
+		4B0000000000000000000008 /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000008 /* CalculatorView.swift */; };
+		4B0000000000000000000009 /* StudyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000009 /* StudyView.swift */; };
+		4B000000000000000000000A /* TinyTalkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A000000000000000000000A /* TinyTalkView.swift */; };
+		4B000000000000000000000B /* CurriculumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A000000000000000000000B /* CurriculumView.swift */; };
+		4B000000000000000000000C /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A000000000000000000000C /* Card.swift */; };
+		4B000000000000000000000D /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A000000000000000000000D /* Lesson.swift */; };
+		4B000000000000000000000E /* NewtonState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A000000000000000000000E /* NewtonState.swift */; };
+		4B000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4A000000000000000000000F /* Assets.xcassets */; };
+		4B0000000000000000000012 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4A0000000000000000000012 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4A0000000000000000000001 /* NewtonApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewtonApp.swift; sourceTree = "<group>"; };
+		4A0000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4A0000000000000000000003 /* PARCRIEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PARCRIEngine.swift; sourceTree = "<group>"; };
+		4A0000000000000000000004 /* StateDiff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateDiff.swift; sourceTree = "<group>"; };
+		4A0000000000000000000005 /* CognitiveLoop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CognitiveLoop.swift; sourceTree = "<group>"; };
+		4A0000000000000000000006 /* NewtonTutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewtonTutor.swift; sourceTree = "<group>"; };
+		4A0000000000000000000007 /* GenerableTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerableTypes.swift; sourceTree = "<group>"; };
+		4A0000000000000000000008 /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		4A0000000000000000000009 /* StudyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyView.swift; sourceTree = "<group>"; };
+		4A000000000000000000000A /* TinyTalkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TinyTalkView.swift; sourceTree = "<group>"; };
+		4A000000000000000000000B /* CurriculumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurriculumView.swift; sourceTree = "<group>"; };
+		4A000000000000000000000C /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
+		4A000000000000000000000D /* Lesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lesson.swift; sourceTree = "<group>"; };
+		4A000000000000000000000E /* NewtonState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewtonState.swift; sourceTree = "<group>"; };
+		4A000000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4A0000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4A0000000000000000000012 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		4A0000000000000000000099 /* Newton.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Newton.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4D0000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4C0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				4C0000000000000000000002 /* Newton */,
+				4C0000000000000000000007 /* Products */,
+				4C0000000000000000000009 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000002 /* Newton */ = {
+			isa = PBXGroup;
+			children = (
+				4A0000000000000000000001 /* NewtonApp.swift */,
+				4A0000000000000000000002 /* ContentView.swift */,
+				4C0000000000000000000003 /* Engine */,
+				4C0000000000000000000004 /* AI */,
+				4C0000000000000000000005 /* Views */,
+				4C0000000000000000000006 /* Models */,
+				4A000000000000000000000F /* Assets.xcassets */,
+				4A0000000000000000000010 /* Info.plist */,
+				4C0000000000000000000008 /* Preview Content */,
+			);
+			path = Newton;
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000003 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				4A0000000000000000000003 /* PARCRIEngine.swift */,
+				4A0000000000000000000004 /* StateDiff.swift */,
+				4A0000000000000000000005 /* CognitiveLoop.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000004 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				4A0000000000000000000006 /* NewtonTutor.swift */,
+				4A0000000000000000000007 /* GenerableTypes.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4A0000000000000000000008 /* CalculatorView.swift */,
+				4A0000000000000000000009 /* StudyView.swift */,
+				4A000000000000000000000A /* TinyTalkView.swift */,
+				4A000000000000000000000B /* CurriculumView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4A000000000000000000000C /* Card.swift */,
+				4A000000000000000000000D /* Lesson.swift */,
+				4A000000000000000000000E /* NewtonState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4A0000000000000000000099 /* Newton.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000008 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				4A0000000000000000000012 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		4C0000000000000000000009 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4E0000000000000000000001 /* Newton */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5B0000000000000000000002 /* Build configuration list for PBXNativeTarget "Newton" */;
+			buildPhases = (
+				4D0000000000000000000001 /* Sources */,
+				4D0000000000000000000002 /* Frameworks */,
+				4D0000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Newton;
+			productName = Newton;
+			productReference = 4A0000000000000000000099 /* Newton.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4F0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4E0000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 5B0000000000000000000001 /* Build configuration list for PBXProject "Newton" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4C0000000000000000000001;
+			productRefGroup = 4C0000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4E0000000000000000000001 /* Newton */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4D0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B0000000000000000000012 /* Preview Assets.xcassets in Resources */,
+				4B000000000000000000000F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4D0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B0000000000000000000001 /* NewtonApp.swift in Sources */,
+				4B0000000000000000000002 /* ContentView.swift in Sources */,
+				4B0000000000000000000003 /* PARCRIEngine.swift in Sources */,
+				4B0000000000000000000004 /* StateDiff.swift in Sources */,
+				4B0000000000000000000005 /* CognitiveLoop.swift in Sources */,
+				4B0000000000000000000006 /* NewtonTutor.swift in Sources */,
+				4B0000000000000000000007 /* GenerableTypes.swift in Sources */,
+				4B0000000000000000000008 /* CalculatorView.swift in Sources */,
+				4B0000000000000000000009 /* StudyView.swift in Sources */,
+				4B000000000000000000000A /* TinyTalkView.swift in Sources */,
+				4B000000000000000000000B /* CurriculumView.swift in Sources */,
+				4B000000000000000000000C /* Card.swift in Sources */,
+				4B000000000000000000000D /* Lesson.swift in Sources */,
+				4B000000000000000000000E /* NewtonState.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5A0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5A0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5A0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Newton/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Newton/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Newton;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.newton.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5A0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Newton/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Newton/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Newton;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.newton.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5B0000000000000000000001 /* Build configuration list for PBXProject "Newton" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A0000000000000000000001 /* Debug */,
+				5A0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5B0000000000000000000002 /* Build configuration list for PBXNativeTarget "Newton" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A0000000000000000000003 /* Debug */,
+				5A0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 4F0000000000000000000001 /* Project object */;
+}
